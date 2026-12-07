@@ -1,0 +1,36 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Java
+backend/target
+*.class
+
+# Python
+python/__pycache__
+python/*.pyc
+venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+.vscode
+# Secrets & runtime data (never commit these)
+cctvBackend/secrets.properties
+cctvBackend/uploads/
+python/.env
+python/data/
+python/models/*.keras
+python/models/*.png
+python/dataset/
+python/samples/*.mp4
+frontend/frontend/.env
+frontend/frontend/node_modules
+frontend/frontend/dist
+cctvBackend/target

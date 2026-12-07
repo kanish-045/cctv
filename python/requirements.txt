@@ -1,0 +1,9 @@
+flask>=3.0
+flask-cors>=4.0
+numpy>=1.26
+opencv-contrib-python>=4.9
+requests>=2.31
+python-dotenv>=1.0
+pillow>=10.0
+# Needed to run the trained LRCN model (use Python 3.10 - 3.12)
+tensorflow>=2.16

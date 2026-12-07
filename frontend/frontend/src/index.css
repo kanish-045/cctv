@@ -1,0 +1,148 @@
+:root {
+  --font-serif: "Times New Roman", Times, serif;
+
+  /* Beige & Green Editorial Surveillance Palette */
+  --bg-main: #F3EFE3;
+  --bg-secondary: #E9E2D2;
+  --bg-card: #FAF8F1;
+  --bg-hover: #EFE9D8;
+  --bg-input: #FFFFFF;
+
+  --green-primary: #355E3B;
+  --green-secondary: #6B8060;
+  --green-dark: #243D2B;
+  --green-tint: rgba(53, 94, 59, 0.08);
+  --green-tint-strong: rgba(53, 94, 59, 0.14);
+
+  --text-primary: #28352A;
+  --text-secondary: #727769;
+  --text-on-accent: #FAF8F1;
+
+  --border-color: #D6D0C1;
+  --border-strong: #B8B09C;
+
+  --status-success: #527A46;
+  --status-success-bg: rgba(82, 122, 70, 0.12);
+  --status-warning: #B58A42;
+  --status-warning-bg: rgba(181, 138, 66, 0.14);
+  --status-danger: #A84C42;
+  --status-danger-bg: rgba(168, 76, 66, 0.12);
+
+  --radius-none: 0px;
+  --transition-fast: 0.15s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+}
+
+html,
+body {
+  font-family: var(--font-serif);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.4;
+  font-size: 14px;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea,
+table,
+th,
+td,
+label,
+span,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+  font-family: var(--font-serif);
+}
+
+/* Scrollbar - square edges, beige & green */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green-secondary);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-main);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--green-dark);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--green-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--green-dark);
+}
+
+/* Sharp Rectangular Surface Panel */
+.surface-panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes spin-anim {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
